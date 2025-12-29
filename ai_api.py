@@ -17,12 +17,12 @@ def gerar_recomendacoes():
 		levando em consideração a vibe,
 		a atmosfera, os temas que aborda, o estilo, 
 		a cinematografia, a maneira como o filme é conduzido 
-		(se é de maneira lenta ou frenetica). 
+		(se é de maneira lenta ou frenética). 
 		Além disso se existirem padrões repetidos 
 		como atores, gêneros, diretores e etc 
 		também leve eles em consideração para decidir 
 		quais filmes recomendar.
-		Por fim, eu que vc responde apenas nesse formato:
+		Por fim, eu quero a resposta apenas nesse formato:
 		filme, ano de lançamento
 		filme, ano de lançamento
 		..."""
