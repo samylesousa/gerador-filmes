@@ -4,6 +4,8 @@ Depois de horas e horas pesquisando novos filmes para assistir em sites como let
 
 É um projeto simples e pessoal, por essa razão decidi usar duas ferramentas como base do projeto: o **streamlit**, que facilitou exponencialmente a criação da interface do usuário, e a **gemini api**, uma API gratuita e fácil de implementar. Ademais, utilizei ***arquivos de texto*** para armazenar os filmes buscando uma melhor manutenção do projeto, visto que no futuro posso expandir a ideia e adicionar novas funcionalidades.
 
+Além de um projeto pessoal, também utilizei a minha ideia para aplicar o que estudei no curso **Explorando IA Generativa em um Pipeline de ETL com Python** da DIO, assim também desenvolvendo o projeto final desse curso.
+
 
 ### Exemplo de uso
 
@@ -26,3 +28,4 @@ Abaixo tem-se o exemplo de uso, no qual o usuário digitou o filme ***"De volta 
 6. crie o arquivo *.env*
 7. crie a variável de ambiente ***GEMINI_API_KEY*** e armazene ela no arquivo *.env* 
 8. streamlit run form.py
+
